@@ -1,0 +1,5 @@
+# MATLAB temporary / autosave files
+*.asv
+*.m~
+*.mat
+*.fig
